@@ -21,7 +21,7 @@ Each problem set provided hands-on experience in applying computer science princ
 
 ---
 
-# Repository Structure
+## Repository Structure
 
 ```text
 MIT-6.0002-Problem-Sets
