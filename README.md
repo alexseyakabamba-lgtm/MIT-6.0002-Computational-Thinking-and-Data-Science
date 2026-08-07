@@ -98,7 +98,7 @@ Throughout the course, I gained practical experience with:
 
 ## Technologies Used
 
-- Python 3
+- Python 
 - Jupyter Notebook (where applicable)
 - NumPy
 - Matplotlib
