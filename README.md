@@ -105,6 +105,7 @@ Throughout the course, I gained practical experience with:
 - Visual Studio Code
 - Git
 - GitHub
+- Pandas
 
 ---
 
